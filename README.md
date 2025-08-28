@@ -1,25 +1,23 @@
 ---
-
 # 📉 Customer Churn Prediction
 
 This repository contains a complete pipeline for predicting customer churn in the telecommunications sector. It helps identify customers likely to leave and offers interpretable insights and retention strategies using machine learning and explainable AI.
-
 ---
 
 ## 🚀 Project Overview
 
 This project uses the **Telco Customer Churn dataset** to:
 
-* Perform in-depth **exploratory data analysis (EDA)** to uncover churn patterns.
-* Train multiple **machine learning models** (Random Forest, LightGBM, and Stacking) for high-recall churn prediction.
-* Deploy an interactive **Streamlit dashboard** that allows users to input customer data, generate predictions, and interpret results using SHAP visualizations.
+- Perform in-depth **exploratory data analysis (EDA)** to uncover churn patterns.
+- Train multiple **machine learning models** (Random Forest, LightGBM, and Stacking) for high-recall churn prediction.
+- Deploy an interactive **Streamlit dashboard** that allows users to input customer data, generate predictions, and interpret results using SHAP visualizations.
 
 ### 🔑 Key Features
 
-* Preprocessing of 23 raw features (5 numerical, 18 categorical) into 28 model-ready features using `ColumnTransformer`.
-* Achieves **F1-score = 0.58** and **ROC-AUC = 0.824** using the Random Forest model.
-* Model explanations and customer-specific insights using **SHAP**.
-* Interactive dashboard for churn risk prediction and stakeholder decision-making.
+- Preprocessing of 23 raw features (5 numerical, 18 categorical) into 28 model-ready features using `ColumnTransformer`.
+- Achieves **F1-score = 0.58** and **ROC-AUC = 0.824** using the Random Forest model.
+- Model explanations and customer-specific insights using **SHAP**.
+- Interactive dashboard for churn risk prediction and stakeholder decision-making.
 
 ---
 
@@ -45,10 +43,10 @@ Customer-Churn-Prediction-/
 
 ## 💻 Prerequisites
 
-* **Python**: 3.12.3
-* **RAM**: Minimum of 4GB for model training and dashboard execution
-* **OS**: Windows, macOS, or Linux
-* **Dataset**: Download `telco_customer_churn.csv` from Kaggle
+- **Python**: 3.12.3
+- **RAM**: Minimum of 4GB for model training and dashboard execution
+- **OS**: Windows, macOS, or Linux
+- **Dataset**: Download `telco_customer_churn.csv` from Kaggle
 
 ---
 
@@ -79,10 +77,10 @@ pip install -r requirements.txt
 
 **Key libraries** used:
 
-* `pandas`, `numpy`, `scikit-learn`
-* `lightgbm`, `imblearn`, `shap`
-* `streamlit`, `plotly`, `seaborn`, `matplotlib`
-* `joblib`
+- `pandas`, `numpy`, `scikit-learn`
+- `lightgbm`, `imblearn`, `shap`
+- `streamlit`, `plotly`, `seaborn`, `matplotlib`
+- `joblib`
 
 ---
 
@@ -111,8 +109,8 @@ Launch Jupyter Notebook and open:
 jupyter notebook EDA.ipynb
 ```
 
-* Visualize churn rates, contract types, payment methods, etc.
-* Validate feature engineering steps like `tenure_bin` and `Fiber_no_Security`.
+- Visualize churn rates, contract types, payment methods, etc.
+- Validate feature engineering steps like `tenure_bin` and `Fiber_no_Security`.
 
 ---
 
@@ -124,16 +122,16 @@ Open the notebook:
 jupyter notebook Model_Development.ipynb
 ```
 
-* Preprocess the dataset and engineer features.
-* Train and evaluate models.
-* Generate SHAP plots for model explainability.
+- Preprocess the dataset and engineer features.
+- Train and evaluate models.
+- Generate SHAP plots for model explainability.
 
 **Artifacts Saved:**
 
-* `models/telco_churn_model.pkl`
-* `models/preprocessor.pkl`
-* `models/feature_names.txt`
-* `models/input_feature_names.txt`
+- `models/telco_churn_model.pkl`
+- `models/preprocessor.pkl`
+- `models/feature_names.txt`
+- `models/input_feature_names.txt`
 
 ---
 
@@ -145,9 +143,9 @@ Start the dashboard:
 streamlit run app.py
 ```
 
-* Access via browser: `http://localhost:8501`
-* Input customer data in the sidebar.
-* View predictions, SHAP-based explanations, and EDA insights.
+- Access via browser: `http://localhost:8501`
+- Input customer data in the sidebar.
+- View predictions, SHAP-based explanations, and EDA insights.
 
 ---
 
@@ -155,22 +153,22 @@ streamlit run app.py
 
 ### ❌ `ValueError: X has 28 features, but ColumnTransformer is expecting 23 features`
 
-* Ensure `input_feature_names.txt` lists only the 23 original raw features.
-* Re-run `Model_Development.ipynb` to regenerate all model artifacts.
+- Ensure `input_feature_names.txt` lists only the 23 original raw features.
+- Re-run `Model_Development.ipynb` to regenerate all model artifacts.
 
 ### ❌ Missing `.pkl` files or `feature_names.txt`
 
-* Execute `Model_Development.ipynb` fully.
-* Confirm the `models/` directory contains all outputs.
+- Execute `Model_Development.ipynb` fully.
+- Confirm the `models/` directory contains all outputs.
 
 ### ❌ Dataset Errors
 
-* Confirm `Data/telco_customer_churn.csv` exists and is formatted correctly.
+- Confirm `Data/telco_customer_churn.csv` exists and is formatted correctly.
 
 ### ❌ Dependency Issues
 
-* Double-check Python version: `python --version`
-* Reinstall packages: `pip install -r requirements.txt`
+- Double-check Python version: `python --version`
+- Reinstall packages: `pip install -r requirements.txt`
 
 ---
 
@@ -192,12 +190,5 @@ Contributions are welcome! Here's how to contribute:
 ## 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
-## 📬 Contact
-
-* GitHub: [@Akobabs](https://github.com/Akobabs)
-* Email: `akorede.ademola[at]yahoo[dot]com`
 
 ---

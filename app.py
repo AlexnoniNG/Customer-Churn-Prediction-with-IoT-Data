@@ -8,6 +8,8 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # Set page config
 st.set_page_config(page_title="Telco Customer Churn Prediction", layout="wide")
 
